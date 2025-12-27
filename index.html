@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Music Player UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="music-player">
+        <!-- Sidebar for Playlist -->
+        <div class="sidebar">
+            <h3>Playlist</h3>
+            <ul>
+                <li class="playlist-item">Shape of You</li>
+                <li class="playlist-item">Blinding Lights</li>
+                <li class="playlist-item">Levitating</li>
+                <li class="playlist-item">Save Your Tears</li>
+                <li class="playlist-item">Peaches</li>
+            </ul>
+        </div>
+
+        <!-- Main Player Section -->
+        <div class="player-container">
+            <div class="top-bar">
+                <button class="like-btn">&#10084;</button>
+                <div class="player-header">
+                    <h3>Now Playing</h3>
+                </div>
+            </div>
+
+            <div class="album-art">
+                <img src="https://upload.wikimedia.org/wikipedia/en/b/b4/Shape_Of_You_%28Official_Single_Cover%29_by_Ed_Sheeran.png" alt="Album Art">
+            </div>
+
+            <!-- Progress Bar Section -->
+            <div class="progress-bar-container">
+                <div class="progress-time">
+                    <span class="current-time">0:00</span> / <span class="duration-time">3:53</span>
+                </div>
+                <input type="range" class="progress-bar" value="50" max="100">
+            </div>
+
+            <!-- Controls at Bottom -->
+            <div class="player-controls">
+                <button class="control-btn prev-btn">&#9664;</button>
+                <button class="control-btn play-btn">&#9654;</button>
+                <button class="control-btn next-btn">&#9654;&#9654;</button>
+            </div>
+
+            <div class="player-info">
+                <span class="song-name">Shape of You</span> - <span class="artist-name">Ed Sheeran</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
